@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">BMK Savings Tracker</string>
+    <string name="dashboard_subtitle">Personal Goal Vault</string>
+    <string name="total_saved_label">Total Saved Across Goals</string>
+    <string name="active_goals_count">%1$d Active Goals</string>
+    <string name="new_goal_button">New Goal</string>
+    <string name="empty_goals_title">Start Your First Savings Goal</string>
+    <string name="empty_goals_body">Create a goal for a new phone, sneakers, or an emergency fund. Everything stays 100% private and offline on your device.</string>
+    <string name="create_first_goal">Create Savings Goal</string>
+    <string name="add_savings">+ Add Savings</string>
+    <string name="withdraw">- Withdraw</string>
+    <string name="amount_label">Amount</string>
+    <string name="note_label">Short note (optional)</string>
+    <string name="note_placeholder">e.g. Weekly allowance, Side gig</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="no_transactions_title">No transactions yet</string>
+    <string name="no_transactions_body">Enter an amount above and tap + Add Savings to log your first deposit.</string>
+    <string name="goal_reached_title">Goal Reached! Congratulations!</string>
+    <string name="goal_reached_body">You hit 100%% of your %1$s target. Keep up the momentum!</string>
+    <string name="delete_goal">Delete Goal</string>
+    <string name="delete_goal_confirm">Delete \"%1$s\" and all its transaction history? This cannot be undone.</string>
+    <string name="delete_entry_confirm">Remove this %1$s entry and recalculate your progress?</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="save_goal">Save Goal</string>
+    <string name="goal_name_label">Goal Name</string>
+    <string name="goal_name_placeholder">e.g. New Phone, Sneakers, Emergency Fund</string>
+    <string name="target_amount_label">Target Amount</string>
+    <string name="currency_label">Currency Symbol</string>
+    <string name="saved_label">Saved</string>
+    <string name="target_label">Target</string>
+    <string name="remaining_label">Remaining</string>
+    <string name="surplus_label">Ahead by</string>
+</resources>

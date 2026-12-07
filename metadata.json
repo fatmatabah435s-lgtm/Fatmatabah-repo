@@ -1,0 +1,6 @@
+{
+  "name": "BMK Savings Tracker",
+  "description": "Offline-first personal savings goal tracker with progress tracking, transaction history, and milestone celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
